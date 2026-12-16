@@ -8,6 +8,8 @@ A free clipboard manager for the Mac menu bar, a CopyClip alternative: ⌃⌘V o
 
 **Download for macOS:** [DS-ClipStack.dmg](https://github.com/dstudiolabs/ds-clipstack/releases/latest/download/DS-ClipStack.dmg) · [all files](https://github.com/dstudiolabs/ds-clipstack/releases)
 
+<p align="center"><img src="docs/demo.gif" width="96%" alt="DS ClipStack in action — animation from dstudio.com.ua/soft"></p>
+
 <p align="center">
   <img src="docs/en-21-clip-set.png" width="46.9%" alt="DS ClipStack — window: command set" title="DS ClipStack — window: command set">
 </p>
